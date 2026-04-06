@@ -1,0 +1,15 @@
+{
+  "run_id": "1d72a54f",
+  "config": {
+    "side": "buy",
+    "parent_quantity": 1000,
+    "horizon_steps": 200,
+    "strategy": "adaptive",
+    "scenario_name": "calm",
+    "seed": 3146
+  },
+  "status": "completed",
+  "created_at": "2026-04-06T19:35:27.689195",
+  "completed_at": "2026-04-06T19:35:34.280577",
+  "error": null
+}

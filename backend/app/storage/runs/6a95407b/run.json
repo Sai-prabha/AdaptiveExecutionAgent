@@ -1,0 +1,15 @@
+{
+  "run_id": "6a95407b",
+  "config": {
+    "side": "buy",
+    "parent_quantity": 1000,
+    "horizon_steps": 200,
+    "strategy": "adaptive",
+    "scenario_name": "volatile",
+    "seed": 45
+  },
+  "status": "completed",
+  "created_at": "2026-04-06T02:16:25.437613",
+  "completed_at": "2026-04-06T02:16:25.486736",
+  "error": null
+}

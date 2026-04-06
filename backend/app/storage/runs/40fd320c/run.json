@@ -1,0 +1,15 @@
+{
+  "run_id": "40fd320c",
+  "config": {
+    "side": "buy",
+    "parent_quantity": 1000,
+    "horizon_steps": 200,
+    "strategy": "twap",
+    "scenario_name": "volatile",
+    "seed": 45
+  },
+  "status": "completed",
+  "created_at": "2026-04-06T19:34:56.659664",
+  "completed_at": "2026-04-06T19:34:56.693319",
+  "error": null
+}

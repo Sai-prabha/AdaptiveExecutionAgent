@@ -1,0 +1,16 @@
+{
+  "benchmark_price": 100.0,
+  "average_execution_price": 100.094867,
+  "filled_quantity": 1017,
+  "remaining_quantity": -17,
+  "fill_completion_pct": 101.7,
+  "execution_duration_steps": 181,
+  "slippage_bps": 9.49,
+  "implementation_shortfall_bps": 9.49,
+  "participation_rate": 0.3591,
+  "num_child_orders": 22,
+  "avg_spread_paid_bps": 84.26,
+  "market_impact_bps": 14.5,
+  "vwap_market": 100.629544,
+  "vwap_execution": 100.094867
+}
